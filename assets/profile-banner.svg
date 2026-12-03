@@ -1,5 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="308" viewBox="0 0 960 308" role="img" aria-labelledby="title">
   <title id="title">Tim Platzer · @EpicGamer4088</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .pulse {
+        animation: pulse 2.8s ease-out 3;
+        transform-origin: 306px 94px;
+      }
+
+      @keyframes pulse {
+        from { opacity: .8; transform: scale(1); }
+        60%, to { opacity: 0; transform: scale(3); }
+      }
+    }
+  </style>
   <defs>
     <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
       <stop stop-color="#131a27"/>
@@ -35,5 +48,6 @@
     <path d="M18 94H49L58 83L68 106L80 70L92 119L105 83L117 94H133L147 67L161 130L180 37L198 148L217 65L231 105L243 87L252 94H306"
           fill="none" stroke="url(#signal)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
     <circle cx="306" cy="94" r="4" fill="#aaa1ff"/>
+    <circle class="pulse" cx="306" cy="94" r="4" fill="none" stroke="#aaa1ff" opacity="0"/>
   </g>
 </svg>
