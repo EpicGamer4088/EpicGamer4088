@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="308" viewBox="0 0 960 308" role="img" aria-labelledby="title">
+  <title id="title">Tim Platzer · @EpicGamer4088</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#131a27"/>
+      <stop offset="1" stop-color="#10121f"/>
+    </linearGradient>
+    <linearGradient id="signal">
+      <stop stop-color="#63f5d0"/>
+      <stop offset="1" stop-color="#aaa1ff"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#313951" stroke-opacity=".62"/>
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="306" rx="24" fill="url(#background)" stroke="#384158" stroke-width="2"/>
+  <path d="M28 52H932" stroke="#384158"/>
+  <g fill="#65738a">
+    <circle cx="40" cy="27" r="4" fill="#63f5d0"/>
+    <circle cx="55" cy="27" r="4"/>
+    <circle cx="70" cy="27" r="4"/>
+  </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <text x="88" y="33" fill="#aebad0" font-size="15">@EpicGamer4088</text>
+    <text x="44" y="233" fill="#b5bfd3" font-size="22">Linux desktop &amp; wireless streaming</text>
+  </g>
+  <text x="39" y="184" fill="#f3f6ff" font-family="system-ui, sans-serif" font-size="86" font-weight="750" letter-spacing="-5">Tim Platzer</text>
+
+  <g transform="translate(592 75)">
+    <rect width="324" height="188" rx="12" fill="#101724" stroke="#384158"/>
+    <rect x="12" y="12" width="300" height="164" fill="url(#grid)"/>
+    <path d="M16 94H308" stroke="#64718a" stroke-dasharray="3 5"/>
+    <path d="M18 94H49L58 83L68 106L80 70L92 119L105 83L117 94H133L147 67L161 130L180 37L198 148L217 65L231 105L243 87L252 94H306"
+          fill="none" stroke="url(#signal)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="306" cy="94" r="4" fill="#aaa1ff"/>
+  </g>
+</svg>

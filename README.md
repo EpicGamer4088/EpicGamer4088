@@ -1,16 +1,25 @@
-## Hi there 👋
+![Tim Platzer, @EpicGamer4088](assets/profile-banner.svg)
 
-<!--
-**EpicGamer4088/EpicGamer4088** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Tim 👋
 
-Here are some ideas to get you started:
+I build desktop apps and like figuring out how software talks to devices. Lately, that's meant getting a Linux desktop to show up on the big screen over Wi-Fi.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+### [WolfCast](https://github.com/EpicGamer4088/WolfCast)
+
+A free Linux app for wireless screen mirroring, desktop extension, and audio streaming to compatible Chromecast and AirPlay devices.
+
+**C++ · Linux · Chromecast · AirPlay**
+
+[Explore the source](https://github.com/EpicGamer4088/WolfCast) · [See releases](https://github.com/EpicGamer4088/WolfCast/releases)
+
+## More projects
+
+| Project | What it is | Built with |
+| :-- | :-- | :-- |
+| [Tic-Tac-Toe](https://github.com/EpicGamer4088/TicTacToe-C) | A classic game I built in C and later [ported to C#](https://github.com/EpicGamer4088/TicTacToe-Cs). | C, C# |
+| [SongLister](https://github.com/EpicGamer4088/SongLister-C) | A song-listing project written in C. | C |
+| [Currency Converter](https://github.com/EpicGamer4088/CurrencyConverter-JavaFX) | A desktop currency converter built with JavaFX. | Java, JavaFX |
+
+[Browse all my repositories →](https://github.com/EpicGamer4088?tab=repositories)
